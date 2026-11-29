@@ -1,0 +1,37 @@
+{
+ "tufek": [
+  "tufek_0.m4a",
+  "tufek_1.m4a",
+  "tufek_2.m4a",
+  "tufek_3.m4a",
+  "tufek_4.m4a",
+  "tufek_5.m4a"
+ ],
+ "agir": [
+  "agir_0.m4a",
+  "agir_1.m4a",
+  "agir_2.m4a",
+  "agir_3.m4a"
+ ],
+ "otomatik": [
+  "otomatik_0.m4a",
+  "otomatik_1.m4a",
+  "otomatik_2.m4a",
+  "otomatik_3.m4a",
+  "otomatik_4.m4a",
+  "otomatik_5.m4a"
+ ],
+ "makineli": [
+  "makineli_0.m4a",
+  "makineli_1.m4a",
+  "makineli_2.m4a",
+  "makineli_3.m4a",
+  "makineli_4.m4a"
+ ],
+ "tabanca": [
+  "tabanca_0.m4a",
+  "tabanca_1.m4a",
+  "tabanca_2.m4a",
+  "tabanca_3.m4a"
+ ]
+}
