@@ -1,0 +1,13 @@
+{
+ "n": 721,
+ "adim": 10,
+ "yari": 3600,
+ "taban": 707,
+ "olcek": 0.25,
+ "enAz": 708.3,
+ "enCok": 1073.4,
+ "png": "sakarya",
+ "lat": 39.61264,
+ "lon": 32.059972,
+ "kaynak": "AWS Terrain Tiles (SRTM)"
+}
