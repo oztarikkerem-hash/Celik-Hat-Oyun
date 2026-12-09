@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Death's Way</title>
+<style>
+  :root { --kagit: #efe6d2; --murekkep: #2a2118; --soluk: #6b5a45; --cizgi: #c9b896; }
+  @media (prefers-color-scheme: dark) {
+    :root { --kagit: #1b1712; --murekkep: #e9dfc9; --soluk: #b3a284; --cizgi: #4a3f30; }
+  }
+  html { background: var(--kagit); }
+  body {
+    margin: 0 auto; max-width: 68ch; padding: 40px 18px 64px;
+    color: var(--murekkep); background: var(--kagit);
+    font: 17px/1.6 Georgia, "Times New Roman", serif;
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; letter-spacing: .01em; text-wrap: balance; }
+  .tarih { color: var(--soluk); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 28px; }
+  h2 { font-size: 19px; margin: 32px 0 6px; padding-top: 14px; border-top: 1px solid var(--cizgi); }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 20px; }
+  a { color: inherit; }
+  .en { margin-top: 48px; color: var(--soluk); font-size: 15px; }
+  .en h2 { color: var(--murekkep); }
+</style>
+</head>
+<body>
+<h1>Gizlilik Politikası</h1>
+<p class="tarih">Death's Way · Son güncelleme: 8 Aralık 2026</p>
+
+<p>Death's Way, tarayıcıda ve Android uygulaması olarak çalışan bir oyundur.
+Hesap açtırmaz, reklam göstermez, uygulama içi satın alma yoktur ve
+kullanıcıyı izleyen bir analiz aracı kullanmaz.</p>
+
+<h2>Cihazında saklananlar</h2>
+<p>İlerlemen (bitirilen görevler, kontrol noktaları), oyun içi kredin,
+ayarların ve çok oyunculu oyunda seçtiğin takma ad yalnızca cihazındaki
+tarayıcı depolamasında (localStorage) tutulur. Bu bilgiler bize ya da
+başka birine gönderilmez. Uygulamanın verilerini silmek ya da uygulamayı
+kaldırmak hepsini siler.</p>
+
+<h2>Oyunun indirilmesi</h2>
+<p>Oyunun dosyaları GitHub Pages'ten (GitHub, Inc.) iner; yazı tipleri
+Google Fonts'tan (Google LLC) gelir. Her web sitesinde olduğu gibi bu
+sunucular isteği yanıtlayabilmek için IP adresini ve tarayıcı bilgisini
+görür; bunlar ilgili şirketin kendi gizlilik politikasına tabidir.
+Biz bu kayıtlara erişmeyiz.</p>
+
+<h2>Çok oyunculu oyun</h2>
+<p>Çok oyunculu oyun, oyuncuları birbirine doğrudan (WebRTC ile) bağlar.
+İlk eşleşme için PeerJS'in ücretsiz sinyal sunucusu (0.peerjs.com)
+kullanılır; bu sunucu ve aynı odadaki oyuncular bağlantı kurulabilmesi
+için IP adresini görür. Oyun sırasında oyun durumu (konum, atışlar,
+skor), seçtiğin takma ad ve lobideki yazılı sohbet mesajları yalnızca
+aynı odadaki oyunculara gider; hiçbir sunucuda saklanmaz, oda kapanınca
+kaybolur. Sohbette istemediğin bir oyuncuyu adının yanındaki düğmeyle
+susturabilirsin; mesajlar kaba sözlere karşı süzülür. Ses ya da görüntü
+aktarımı yoktur. Çok oyunculu oyuna girmezsen bu bağlantıların hiçbiri
+kurulmaz.</p>
+
+<h2>İzinler</h2>
+<p>Android uygulaması yalnızca internet erişimi ister. Kamera, mikrofon,
+konum, rehber ya da dosya izni istemez. Telefonda isteğe bağlı jiroskopla
+nişan, ayarlardan açılırsa cihazın hareket algılayıcısını oyun içinde
+kullanır; bu veri cihazdan çıkmaz.</p>
+
+<h2>Çocuklar</h2>
+<p>Oyun savaş temalıdır ve 13 yaş altı çocuklara yönelik değildir.
+Çocuklardan bilerek kişisel veri toplamayız; zaten hiç kişisel veri
+toplamıyoruz.</p>
+
+<h2>Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir.
+Soruların için:
+<a href="https://github.com/oztarikkerem-hash/Celik-Hat-Oyun/issues">github.com/oztarikkerem-hash/Celik-Hat-Oyun/issues</a>.</p>
+
+<div class="en">
+<h2>Privacy Policy (English summary)</h2>
+<p>Death's Way has no accounts, no ads, no in-app purchases and no analytics.
+Progress, settings and your multiplayer nickname are stored only in your
+device's browser storage and are never sent to us. Game files are served by
+GitHub Pages and fonts by Google Fonts, which see your IP address as any web
+server does. Multiplayer connects players directly over WebRTC, using the
+free PeerJS signaling server (0.peerjs.com) to set up the connection; that
+server and the other players in your room can see your IP address. Game
+state, your nickname and lobby text chat go only to players in the same room;
+nothing is stored on a server. You can mute any player in chat, and messages
+are filtered for profanity. There is no voice or video. The
+Android app requests only internet access. The game is not directed at
+children under 13. Questions:
+<a href="https://github.com/oztarikkerem-hash/Celik-Hat-Oyun/issues">GitHub issues</a>.</p>
+</div>
+</body>
+</html>
