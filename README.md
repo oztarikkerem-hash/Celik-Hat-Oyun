@@ -6,6 +6,10 @@ Tarayıcıda çalışan birinci şahıs nişancı oyunu. Bu depo yalnızca yayı
 
 ## Model lisansları
 
+Kurtuluş Savaşı askerlerinin gövdesi **MakeHuman / MPFB 2** (CC0,
+static.makehumancommunity.org); kıyafet, kıl, iskelet ve çene kemiği
+`tools/askerler1921/` ile kodla kuruldu.
+
 Oyun içinde ana ekranın sağ alt köşesindeki **Lisanslar** bağlantısından da görülür.
 Aşağıdakilerin hepsi Sketchfab'den, **CC BY 4.0** (creativecommons.org/licenses/by/4.0):
 
@@ -16,10 +20,7 @@ Aşağıdakilerin hepsi Sketchfab'den, **CC BY 4.0** (creativecommons.org/licens
   Mixamo iskeletine aktarıldı, düşman teçhizatı yeniden boyandı.
 - "WW2 Soviet Uniform" — **tnnv**
   (sketchfab.com/3d-models/ww2-soviet-uniform-f85a4ed8c33a43eca1a7caa45f7acf99).
-  Kurtuluş Savaşı'nın Türk askerleri; başlık ve kumaş rengi değiştirildi.
-- "WW2 German Wehrmacht Soldier" — **Tactical_Beard**
-  (sketchfab.com/3d-models/ww2-german-wehrmacht-soldier-8f519608b01247fbb9d7bc119ce961ff).
-  Yunan askerleri; arma silindi, üniforma yeniden boyandı.
+  Büyük Taarruz final videosundaki Türk askerleri; başlık ve kumaş rengi değiştirildi.
 - "Colt Peacemaker" — **Wilbruh**
   (sketchfab.com/3d-models/colt-peacemaker-c5b9f236c0d14038993d461a27be17de).
   Oyunda "Altıpatlar"; parçalar ayrılıp canlandırıldı.
