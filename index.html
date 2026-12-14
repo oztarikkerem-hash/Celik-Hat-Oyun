@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Rye&family=Saira+Condensed:wght@400;600;700&family=Share+Tech+Mono&display=swap">
-<link rel="stylesheet" href="oyun.css?v=13108423f1">
+<link rel="stylesheet" href="oyun.css?v=cf63dd59a3">
 <script type="importmap">{"imports": {"three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/", "rapier": "./vendor/rapier3d-compat.js"}}</script>
 <link rel="modulepreload" href="./vendor/rapier3d-compat.js">
 </head>
@@ -106,42 +106,6 @@
   </div>
 </div>
 <p id="subtitle" class="subtitle" hidden></p>
-<button id="phone-toast" class="phone-toast" type="button" hidden>
-  <span class="pt-app">MESAJ</span><b>Komutan</b><span>1 yeni mesaj · telefonu çıkar (P)</span>
-</button>
-<div id="phone" class="phone" aria-live="polite">
-  <div class="phone-body">
-    <div class="phone-status"><span>12:00</span><span>▮▮▮ 4G ▬</span></div>
-    <header class="phone-head"><span class="phone-avatar">K</span><div><b>Komutan</b><small>şifreli hat</small></div></header>
-    <ol id="phone-msgs" class="phone-msgs"></ol>
-    <footer class="phone-foot">P — telefonu kaldır</footer>
-  </div>
-</div>
-<p id="nav-readout" class="nav-readout" hidden></p>
-<p id="disguise-tag" class="disguise-tag" hidden>KILIK · DÜŞMAN ÜNİFORMASI</p>
-<div id="cmd-menu" class="cmd-menu" hidden></div>
-<div id="gun-shop" class="gun-shop" hidden></div>
-<div id="army-panel" class="army-panel" hidden></div>
-<div id="rank-card" class="rank-card" hidden>
-  <div class="rank-inner">
-    <svg viewBox="0 0 200 230" aria-hidden="true">
-      <g fill="none" stroke="#d8b24a" stroke-width="5" stroke-linecap="round">
-        <path d="M60 110 C40 80 44 46 70 26"/><path d="M140 110 C160 80 156 46 130 26"/>
-      </g>
-      <g fill="#d8b24a">
-        <ellipse cx="52" cy="92" rx="9" ry="4" transform="rotate(-60 52 92)"/><ellipse cx="50" cy="68" rx="9" ry="4" transform="rotate(-80 50 68)"/>
-        <ellipse cx="58" cy="44" rx="9" ry="4" transform="rotate(-110 58 44)"/><ellipse cx="148" cy="92" rx="9" ry="4" transform="rotate(60 148 92)"/>
-        <ellipse cx="150" cy="68" rx="9" ry="4" transform="rotate(80 150 68)"/><ellipse cx="142" cy="44" rx="9" ry="4" transform="rotate(110 142 44)"/>
-      </g>
-      <circle cx="100" cy="70" r="30" fill="#e30a17" stroke="#d8b24a" stroke-width="3"/>
-      <circle cx="96" cy="70" r="15" fill="#fff"/><circle cx="99.75" cy="70" r="12" fill="#e30a17"/>
-      <path fill="#fff" d="M112.3 62.5 L114.1 67.6 L119.4 67.7 L115.2 70.9 L116.7 76.1 L112.3 73.0 L107.9 76.1 L109.4 70.9 L105.2 67.7 L110.5 67.6 Z" transform="rotate(-90 112.3 70)"/>
-      <path fill="#d8b24a" d="M70.0 144.0 L75.6 160.2 L92.8 160.6 L79.1 171.0 L84.1 187.4 L70.0 177.6 L55.9 187.4 L60.9 171.0 L47.2 160.6 L64.4 160.2 Z"/><path fill="#d8b24a" d="M130.0 144.0 L135.6 160.2 L152.8 160.6 L139.1 171.0 L144.1 187.4 L130.0 177.6 L115.9 187.4 L120.9 171.0 L107.2 160.6 L124.4 160.2 Z"/>
-    </svg>
-    <span class="rank-eyebrow">TERFİ</span>
-    <strong>TÜMGENERAL</strong>
-  </div>
-</div>
 <div id="tacho" class="tacho" hidden aria-hidden="true">
   <svg viewBox="-100 -100 200 200">
     <circle r="96" class="tacho-face"/>
@@ -154,8 +118,6 @@
     <text y="90" class="tacho-unit">km/sa</text>
   </svg>
 </div>
-<div id="smoke-veil" class="smoke-veil" aria-hidden="true"></div>
-<div id="op-fade" class="op-fade" aria-hidden="true"></div>
 <div id="cine" class="cine" hidden>
   <div class="cine-bar cine-top"></div>
   <div class="cine-bar cine-bottom"></div>
@@ -393,7 +355,7 @@
         <div><dt>0</dt><dd>Bıçak (sol tık: savur)</dd></div>
         <div><dt>B</dt><dd>Arslan dürbünlü tüfek</dd></div>
         <div><dt>Y</dt><dd>Çift Toygar (mağazadan)</dd></div>
-        <div><dt>P</dt><dd>Silahı cebe koy / çıkar (Suikast'ta mesaj gelince telefon)</dd></div>
+        <div><dt>P</dt><dd>Silahı cebe koy / çıkar</dd></div>
         <div><dt>Esc</dt><dd>Duraklat</dd></div>
         <div><dt>Tab</dt><dd>Çok oyunculu: skor tablosu (basılı tut)</dd></div>
         <div><dt>Enter</dt><dd>Çok oyunculu: sohbet</dd></div>
@@ -425,10 +387,8 @@
         <li><strong>Classic M4 (M4A1)</strong><span>Mateusz Woliński · Sketchfab</span><em>CC BY 4.0</em><p>Siyaha boyandı, dokular 2048 piksele indirildi.</p></li>
         <li><strong>Diğer silah, araç ve yapı modelleri</strong><span>Sketchfab ve kişisel Blender dosyaları</span><em>Yazarlarına ait</em><p>Toygar .50, AK-47, Ayaz 556, Tuğrul .338, Sungur .50, Sağanak MG, Girdap, bazuka, muharebe bıçağı, tanklar ve benzin istasyonu.</p></li>
         <li><strong>Zırhlı personel taşıyıcı</strong><span>Death's Way</span><em>Özgün</em><p>Oyun içinde yordamsal olarak kurulan özgün model.</p></li>
-        <li><strong>Çoklu roketatar (MLRS)</strong><span>Kişisel Blender dosyası</span><em>Özgün</em><p>Füze Rampası görevindeki 8×8 roketatar kamyonu ve füzesi.</p></li>
         <li><strong>Mühimmat sandığı, kumanda, orman yolu</strong><span>Death's Way</span><em>Özgün</em><p>Kodla kurulan modeller.</p></li>
         <li><strong>Meşe ağacı</strong><span>Death's Way</span><em>Özgün</em><p>Tank alanındaki ağaçlar; gövde, dallar ve yaprak dokusu kodla üretilir.</p></li>
-        <li><strong>Arazi aracı ve savaş şehri</strong><span>Death's Way</span><em>Özgün</em><p>Suikast görevindeki 4×4 ve akışla kurulan şehir; kodla üretilir.</p></li>
       </ul>
     </section>
     <section class="lic-group">
@@ -610,50 +570,22 @@
     <div class="shop-wrap">
       <header class="shop-head">
         <div>
-          <span class="eyebrow" id="loadout-eyebrow">BASKIN · DONANIM</span>
-          <h2 id="loadout-title">İki silah seç</h2>
+          <span class="eyebrow" id="loadout-eyebrow">GÖREV · DONANIM</span>
+          <h2 id="loadout-title">Dört silah seç</h2>
         </div>
         <div class="shop-credit">
-          <span class="label">SEÇİLEN</span><strong id="raid-pick-count">0 / 2</strong>
+          <span class="label">SEÇİLEN</span><strong id="raid-pick-count">0 / 4</strong>
         </div>
       </header>
-      <p class="shop-note" id="loadout-note-genel" hidden>
+      <p class="shop-note" id="loadout-note-genel">
         Göreve <b>dört silahla</b> gireceksin — hepsiyle değil. Bıçak (0) her zaman
         yanında. Silahlar normal cephaneleriyle gelir; seçimden sonra alanı seçersin.
-      </p>
-      <p class="shop-note" id="loadout-note-baskin">
-        Dört silah arkadaşınla evdesin; ev dört dalgada basılacak (20 · 25 · 30 · 25).
-        Her silah diğer görevlerdeki cephanesiyle gelir (örneğin Sağanak MG: 100 + 400);
-        dalga aralarında ikmal yapılır.
-        Kuzey ve güney pencerelerinde <b>iki M2 Browning</b> kurulu, her birinde
-        10.000 mermi: yanına gidip <b>F</b> ile geç. Sen ve dört silah arkadaşın, gelen
-        hasarın <b>%80'ini soğuran</b> kurşun geçirmez yelek giyiyorsunuz.
-        Pencerelerde <b>kurşun geçirmez cam</b> var: <b>F</b> ile açıp ateş et, kapatıp
-        korun. Çok hasar alan cam kırılır.
       </p>
       <div class="shop-grid loadout-grid" id="raid-loadout-grid"></div>
       <nav class="shop-foot">
         <button id="raid-start-btn" class="primary-btn" type="button" disabled>Alan seçimine geç</button>
         <button id="raid-back-btn" class="ghost-btn" type="button">Geri</button>
       </nav>
-    </div>
-  </div>
-  <div id="raidFinale" class="raid-finale" hidden>
-    <h1 id="finale-title" class="finale-title">KAHRAMAN ASKER</h1>
-    <div id="finale-flag" class="finale-flag" hidden>
-      <canvas id="flag-canvas" width="900" height="560" aria-label="Türk bayrağı"></canvas>
-      <span class="eyebrow">BASKIN · 1. BÖLÜM TAMAMLANDI</span>
-      <div class="finale-stats">
-        <span>DALGA <b>4/4</b></span>
-        <span>ÖLDÜRME <b id="finale-kills">0</b></span>
-        <span>PUAN <b id="finale-score">0</b></span>
-        <span>İSABET <b id="finale-acc">0%</b></span>
-      </div>
-      <p class="finale-soon">İkinci bölüm yakında</p>
-      <div class="btn-row">
-        <button id="finale-home-btn" class="primary-btn" type="button">Ana menüye dön</button>
-        <button id="finale-retry-btn" class="ghost-btn" type="button">Tekrar oyna</button>
-      </div>
     </div>
   </div>
   <div id="victory" class="overlay gameover" hidden>
@@ -692,6 +624,6 @@
     </div>
   </div>
 </div>
-<script>(function(){var n="13108423f1";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
+<script>(function(){var n="cf63dd59a3";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
 </body>
 </html>
