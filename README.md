@@ -1,4 +1,4 @@
-# Death's Way
+# Çelik Hat
 
 **Oyna:** https://oztarikkerem-hash.github.io/Celik-Hat-Oyun/
 
