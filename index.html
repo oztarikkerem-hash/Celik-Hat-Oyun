@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Rye&family=Saira+Condensed:wght@400;600;700&family=Share+Tech+Mono&display=swap">
 <style>@font-face{font-family:"Celik Poster";src:url("assets/fonts/celik-poster.woff2") format("woff2");font-display:swap}</style>
-<link rel="stylesheet" href="oyun.css?v=a5d46d5968">
+<link rel="stylesheet" href="oyun.css?v=81d2fc633d">
 <script type="importmap">{"imports": {"three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/", "rapier": "./vendor/rapier3d-compat.js"}}</script>
 <link rel="modulepreload" href="./vendor/rapier3d-compat.js">
 </head>
@@ -279,14 +279,9 @@
     <div class="home-left">
       <header class="home-brand">
         <h1 class="home-title">Çelik <span>Hat</span></h1>
-        <p class="lede">İnönü’den bugüne cepheler, tank birlikleri ve sonu gelmeyen dalgalar. Hattı ne kadar tutabilirsin?</p>
+        <p class="lede">İnönü’den bugüne cepheler ve sonu gelmeyen dalgalar. Hattı ne kadar tutabilirsin?</p>
       </header>
       <nav class="home-menu" aria-label="Ana menü">
-        <button id="home-chapters-btn" class="menu-item" type="button">
-          <span class="mi-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h16v2.5A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="M8 14v-3h7v3"/><path d="M15 12h6"/><circle cx="8" cy="16.5" r=".6"/><circle cx="12" cy="16.5" r=".6"/><circle cx="16" cy="16.5" r=".6"/></svg></span>
-          <span class="mi-text"><b>Bölümler</b><small>Zırhlı birlik · tank görevleri</small></span>
-          <span class="mi-go" aria-hidden="true">›</span>
-        </button>
         <button id="home-kurtulus-btn" class="menu-item featured" type="button">
           <span class="mi-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M11 4.6a7.4 7.4 0 1 0 0 14.8 7.4 7.4 0 1 0 0-14.8zm1.8 1.8a5.6 5.6 0 1 0 0 11.2 5.6 5.6 0 1 0 0-11.2z"/><path fill="currentColor" d="M15.6 12l2.5.8 1.5-2.1v2.6l2.5.8-2.5.8v2.6l-1.5-2.1-2.5.8 1.6-2.1z"/></svg></span>
           <span class="mi-text"><b>Kurtuluş Savaşı</b><small>Sakarya · Büyük Taarruz · Terörle Mücadele</small></span>
@@ -388,10 +383,9 @@
         <li><strong>FSB Operator</strong><span>SpatialNeglect · Sketchfab</span><em>CC BY 4.0</em><p>Alemdar baskınının Fransız bahriyelileri, süngü boğuşmasındaki Yunan askeri, siviller ve örgüt militanları. Karakterin elindeki silah modeli çıkarıldı.</p></li>
         <li><strong>M2 Browning Machine Gun</strong><span>Ajay Kumar · Sketchfab</span><em>CC BY 4.0</em><p>Mevzi makinelileri. Dokular küçültüldü, üçgen sayısı yarıya indirildi.</p></li>
         <li><strong>Classic M4 (M4A1)</strong><span>Mateusz Woliński · Sketchfab</span><em>CC BY 4.0</em><p>Siyaha boyandı, dokular 2048 piksele indirildi.</p></li>
-        <li><strong>Diğer silah, araç ve yapı modelleri</strong><span>Sketchfab ve kişisel Blender dosyaları</span><em>Yazarlarına ait</em><p>Toygar .50, AK-47, Ayaz 556, Tuğrul .338, Sungur .50, Sağanak MG, Girdap, bazuka, muharebe bıçağı, tanklar ve benzin istasyonu.</p></li>
+        <li><strong>Diğer silah, araç ve yapı modelleri</strong><span>Sketchfab ve kişisel Blender dosyaları</span><em>Yazarlarına ait</em><p>Toygar .50, AK-47, Ayaz 556, Tuğrul .338, Sungur .50, Sağanak MG, Girdap, bazuka ve muharebe bıçağı.</p></li>
         <li><strong>Zırhlı personel taşıyıcı</strong><span>Çelik Hat</span><em>Özgün</em><p>Oyun içinde yordamsal olarak kurulan özgün model.</p></li>
         <li><strong>Mühimmat sandığı, kumanda, orman yolu</strong><span>Çelik Hat</span><em>Özgün</em><p>Kodla kurulan modeller.</p></li>
-        <li><strong>Meşe ağacı</strong><span>Çelik Hat</span><em>Özgün</em><p>Tank alanındaki ağaçlar; gövde, dallar ve yaprak dokusu kodla üretilir.</p></li>
       </ul>
     </section>
     <section class="lic-group">
@@ -447,53 +441,6 @@
     </div>
   </div>
 </div>
-<div id="tank-hud" hidden>
-    <div class="tank-panel">
-      <div class="tank-row">
-        <span class="label">ZIRH</span>
-        <div class="bar"><i id="tank-hp"></i></div>
-        <strong id="tank-hp-num">100</strong>
-      </div>
-      <div class="tank-row">
-        <span class="label">YAKIT</span>
-        <div class="bar fuel"><i id="tank-fuel"></i></div>
-        <strong id="tank-fuel-num">60</strong>
-      </div>
-    </div>
-    <div class="tank-weapon">
-      <span id="tank-mode">ANA TOP</span>
-      <div class="bar reload"><i id="tank-reload"></i></div>
-      <span id="tank-mg">150</span>
-    </div>
-    <div class="tank-objectives">
-      <span class="eyebrow" id="tank-mission-name">Hat Yarması</span>
-      <span id="tank-obj-kill">0/10 tank</span>
-      <span id="tank-obj-fuel">0/1 ikmal</span>
-    </div>
-    <p id="tank-hint" class="tank-hint" hidden></p>
-  </div>
-  <div id="tankFrame" hidden>
-    <iframe id="tankIframe" title="Zırhlı görev"></iframe>
-    <button id="tankExit" class="ghost-btn" type="button">← Bölümlere dön</button>
-  </div>
-  <div id="chapterScreen" class="overlay shop" hidden>
-    <div class="shop-wrap">
-      <header class="shop-head">
-        <div>
-          <span class="eyebrow">ZIRHLI BİRLİK</span>
-          <h2 id="chapter-title">Bölümler</h2>
-        </div>
-        <div class="shop-credit">
-          <span class="label">BÖLÜM</span><strong id="chapter-num">1 / 1</strong>
-        </div>
-      </header>
-      <p class="shop-note" id="chapter-note"></p>
-      <div class="shop-grid" id="chapter-grid"></div>
-      <nav class="shop-foot">
-        <button id="chapter-back-btn" class="ghost-btn" type="button">Ana menüye dön</button>
-      </nav>
-    </div>
-  </div>
   <div id="kurtulusScreen" class="overlay shop kurtulus" hidden>
     <div class="shop-wrap">
       <header class="shop-head">
@@ -510,24 +457,6 @@
       <div class="kurtulus-yakinda"><span>İnönü Muharebeleri</span><small>Yakında</small></div>
       <nav class="shop-foot">
         <button id="kurtulus-back-btn" class="ghost-btn" type="button">Ana menüye dön</button>
-      </nav>
-    </div>
-  </div>
-  <div id="tankPickScreen" class="overlay shop" hidden>
-    <div class="shop-wrap">
-      <header class="shop-head">
-        <div>
-          <span class="eyebrow">ARAÇ SEÇİMİ</span>
-          <h2 id="tankpick-mission">Hat Yarması</h2>
-        </div>
-      </header>
-      <p class="shop-note">
-        Seçmediğin aracı DÜŞMAN kullanacak. Yakıtın göreve göre sınırlı:
-        haritadaki ikmal noktasına uğramadan hattı temizleyemezsin.
-      </p>
-      <div class="shop-grid" id="tankpick-grid"></div>
-      <nav class="shop-foot">
-        <button id="tankpick-back-btn" class="ghost-btn" type="button">Geri</button>
       </nav>
     </div>
   </div>
@@ -628,6 +557,6 @@
     </div>
   </div>
 </div>
-<script>(function(){var n="a5d46d5968";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
+<script>(function(){var n="81d2fc633d";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
 </body>
 </html>
