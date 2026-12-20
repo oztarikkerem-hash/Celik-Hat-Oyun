@@ -7,11 +7,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Çelik Hat</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b0f0d'/><path d='M5 17h14l3-4h5v3h-4l-3 5H9z' fill='%23e8a33d'/></svg>">
+<link rel="preload" as="image" href="assets/yukleme/siper.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Rye&family=Saira+Condensed:wght@400;600;700&family=Share+Tech+Mono&display=swap">
 <style>@font-face{font-family:"Celik Poster";src:url("assets/fonts/celik-poster.woff2") format("woff2");font-display:swap}</style>
-<link rel="stylesheet" href="oyun.css?v=1daec1ca90">
+<link rel="stylesheet" href="oyun.css?v=fd8960afa5">
 <script type="importmap">{"imports": {"three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/", "rapier": "./vendor/rapier3d-compat.js"}}</script>
 <link rel="modulepreload" href="./vendor/rapier3d-compat.js">
 </head>
@@ -266,12 +267,17 @@
     </div>
   </footer>
 </div>
-<div id="loader" class="overlay loader">
-  <div class="panel">
-    <span class="eyebrow">ÇELİK HAT</span>
-    <h1>Cephanelik yükleniyor</h1>
+<div id="loader" class="overlay loader yukleme">
+  <div class="yk-sahne" aria-hidden="true">
+    <div class="yk-resim yk-a gorunur ilk" style="background-image:url(assets/yukleme/siper.webp)"></div>
+    <div class="yk-resim yk-b"></div>
+  </div>
+  <div class="yk-marka">Çelik <span>Hat</span></div>
+  <p class="yk-ipucu"><b>İPUCU</b><span id="yk-ipucu-metin">Siperde çömelmek seni tamamen saklar; doğrulup ateş et, sonra yine eğil.</span></p>
+  <div class="yk-durum" role="status" aria-live="polite">
+    <span id="load-status" class="load-status">Başlatılıyor…</span>
+    <span class="yk-donen" aria-hidden="true"></span>
     <div class="load-bar"><span id="load-fill"></span></div>
-    <p id="load-status" class="load-status">Başlatılıyor…</p>
   </div>
 </div>
 <div id="home" class="overlay home" hidden>
@@ -557,6 +563,6 @@
     </div>
   </div>
 </div>
-<script>(function(){var n="1daec1ca90";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
+<script>(function(){var n="fd8960afa5";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
 </body>
 </html>
