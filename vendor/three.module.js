@@ -15694,7 +15694,8 @@ class WebGLRenderer {
 						const materialProperties = properties.get( material );
 						const program = materialProperties.currentProgram;
 
-						if ( program.isReady() ) {
+						// Çelik Hat: malzeme derlenirken atılmışsa programı yoktur; hata verince söz hiç çözülmüyordu
+						if ( program === undefined || program.isReady() ) {
 
 							// remove any programs that report they're ready to use from the list
 							materials.delete( material );
