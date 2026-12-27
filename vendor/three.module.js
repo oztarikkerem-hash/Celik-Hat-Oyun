@@ -7810,6 +7810,8 @@ function ShadowUniformsCache() {
 
 let nextVersion = 0;
 
+const _sonukIsik = { position: new Vector3(), color: new Color( 0, 0, 0 ), distance: 0.01, decay: 0 };
+
 function shadowCastingAndTexturingLightsFirst( lightA, lightB ) {
 
 	return ( lightB.castShadow ? 2 : 0 ) - ( lightA.castShadow ? 2 : 0 ) + ( lightB.map ? 1 : 0 ) - ( lightA.map ? 1 : 0 );
@@ -8082,6 +8084,16 @@ function WebGLLights( extensions ) {
 		state.ambient[ 0 ] = r;
 		state.ambient[ 1 ] = g;
 		state.ambient[ 2 ] = b;
+
+		// Çelik Hat: ışık sayısı değişince three.js bütün malzemeleri yeniden derliyor
+		// (ilk atışta / patlamada donma). Sayı 8'in katına sönük ışıkla tamamlanır.
+		const dolu = Math.max( 8, Math.ceil( pointLength / 8 ) * 8 );
+
+		while ( pointLength < dolu ) {
+
+			state.point[ pointLength ++ ] = _sonukIsik;
+
+		}
 
 		const hash = state.hash;
 
