@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Rye&family=Saira+Condensed:wght@400;600;700&family=Share+Tech+Mono&display=swap">
 <style>@font-face{font-family:"Celik Poster";src:url("assets/fonts/celik-poster.woff2") format("woff2");font-display:swap}</style>
-<link rel="stylesheet" href="oyun.css?v=99036a8ddd">
+<link rel="stylesheet" href="oyun.css?v=b1ae12ef39">
 <script type="importmap">{"imports": {"three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/", "rapier": "./vendor/rapier3d-compat.js"}}</script>
 <link rel="modulepreload" href="./vendor/rapier3d-compat.js">
 </head>
@@ -290,7 +290,7 @@
       <nav class="home-menu" aria-label="Ana menü">
         <button id="home-kurtulus-btn" class="menu-item featured" type="button">
           <span class="mi-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M11 4.6a7.4 7.4 0 1 0 0 14.8 7.4 7.4 0 1 0 0-14.8zm1.8 1.8a5.6 5.6 0 1 0 0 11.2 5.6 5.6 0 1 0 0-11.2z"/><path fill="currentColor" d="M15.6 12l2.5.8 1.5-2.1v2.6l2.5.8-2.5.8v2.6l-1.5-2.1-2.5.8 1.6-2.1z"/></svg></span>
-          <span class="mi-text"><b>Kurtuluş Savaşı</b><small>İnönü · Sakarya · Büyük Taarruz</small></span>
+          <span class="mi-text"><b>Kurtuluş Savaşı</b><small>Sakarya · Büyük Taarruz · Terörle Mücadele</small></span>
           <span class="mi-go" aria-hidden="true">›</span>
         </button>
         <button id="home-missions-btn" class="menu-item" type="button">
@@ -379,13 +379,14 @@
         <li><strong>Soldier Full Tactical Gear</strong><span>DanlyVostok · Sketchfab</span><em>CC BY 4.0</em><p>Günümüz görevlerindeki müttefik ve düşman askerler. İskelet Mixamo'ya aktarıldı, dokular küçültüldü, düşmanların teçhizatı coyote rengine boyandı.</p></li>
         <li><strong>S.W.A.T. Operator Remaster</strong><span>SpatialNeglect · Sketchfab</span><em>CC BY 4.0</em><p>Birinci şahıs eller (1921 askerleri inmezse Kurtuluş Savaşı'nın Türk askerleri de). Dokular küçültüldü, iskelet adları sadeleştirildi.</p></li>
         <li><strong>Kurtuluş Savaşı askerleri</strong><span>Gövde: MakeHuman · MPFB 2 · kıyafet, kıl, iskelet: Çelik Hat</span><em>CC0 · Özgün</em><p>Dört Türk (onbaşı, efe, teğmen, çavuş) ve dört Yunan (er, evzon, yüzbaşı, miğferli er) askeri. Gövde MakeHuman'dan; kıyafetler, kalpak ve kabalak, gerçek kıllar ve konuşurken oynayan çene kodla kuruldu, oyun için dokuya pişirildi.</p></li>
+        <li><strong>Terörle Mücadele askerleri</strong><span>Gövde: MakeHuman · MPFB 2 · kıyafet, teçhizat, kıl, iskelet: Çelik Hat</span><em>CC0 · Özgün</em><p>Dört müttefik (er, jandarma komando, özel kuvvetler, korucu) ve üç örgüt militanı. Kamuflaj, yelek, kask, bere, puşi ve sarık kodla kuruldu; gerçek örgüt amblemi kullanılmadı.</p></li>
         <li><strong>Kurtuluş Savaşı eşyaları</strong><span>Çelik Hat (Blender, kodla)</span><em>Özgün</em><p>Kerpiç ev, çadır, Yunan dağ topu, Maxim makineli, kağnı, ahşap köprü, çeşme, telgraf direği, cephane sandığı, sığınak, tüfek çatısı ve siper eşyaları.</p></li>
         <li><strong>WW2 Soviet Uniform</strong><span>tnnv · Sketchfab</span><em>CC BY 4.0</em><p>Büyük Taarruz final videosundaki Türk askerleri (Mixamo iskeletine aktarıldı, kumaş haki tona çekildi).</p></li>
         <li><strong>Colt Peacemaker</strong><span>Wilbruh · Sketchfab</span><em>CC BY 4.0</em><p>Kurtuluş'ta siperde ve kulübelerde bulunan altıpatlar. Parçalar (silindir, kapak, horoz, çubuk) ayrılıp oynatıldı, dokular küçültüldü.</p></li>
         <li><strong>The Free Firearm Sound Library</strong><span>Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney</span><em>CC0</em><p>Gerçek atış kayıtları: Arisaka ve Mosin Nagant (Mauser 98), M1917, AK-47, AR-15, 1911. Atışlar tek tek kesildi, kuyrukları kısaltıldı.</p></li>
         <li><strong>Türkçe seslendirme: Piper</strong><span>Fahrettin ve Fettah sesleri · rhasspy/piper-voices</span><em>MIT · veri CC0</em><p>Bütün karakter replikleri: orta yaşlı karakterler Fahrettin, gençler Fettah sesiyle. Eğitim verisi NabuCasa voice-datasets (CC0); modeller Piper'ın lessac sesinden ince ayarlı. Perde, hız ve tını karakter başına işlendi.</p></li>
         <li><strong>Sakarya arazisi</strong><span>AWS Terrain Tiles (SRTM, NASA) · Mapzen</span><em>Kamu malı</em><p>Polatlı–Duatepe'nin gerçek yükseklik verisi; gerçek Dua Tepe oyundaki Duatepe'nin altında. Tepe koordinatı OpenStreetMap'ten.</p></li>
-        <li><strong>FSB Operator</strong><span>SpatialNeglect · Sketchfab</span><em>CC BY 4.0</em><p>Süngü boğuşmasındaki Yunan askeri, yedek asker modeli. Karakterin elindeki silah modeli çıkarıldı.</p></li>
+        <li><strong>FSB Operator</strong><span>SpatialNeglect · Sketchfab</span><em>CC BY 4.0</em><p>Süngü boğuşmasındaki Yunan askeri, siviller ve örgüt militanları. Karakterin elindeki silah modeli çıkarıldı.</p></li>
         <li><strong>M2 Browning Machine Gun</strong><span>Ajay Kumar · Sketchfab</span><em>CC BY 4.0</em><p>Mevzi makinelileri. Dokular küçültüldü, üçgen sayısı yarıya indirildi.</p></li>
         <li><strong>Classic M4 (M4A1)</strong><span>Mateusz Woliński · Sketchfab</span><em>CC BY 4.0</em><p>Siyaha boyandı, dokular 2048 piksele indirildi.</p></li>
         <li><strong>Diğer silah, araç ve yapı modelleri</strong><span>Sketchfab ve kişisel Blender dosyaları</span><em>Yazarlarına ait</em><p>Toygar .50, AK-47, Ayaz 556, Tuğrul .338, Sungur .50, Sağanak MG, Girdap, bazuka ve muharebe bıçağı.</p></li>
@@ -563,6 +564,6 @@
     </div>
   </div>
 </div>
-<script>(function(){var n="99036a8ddd";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
+<script>(function(){var n="b1ae12ef39";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
 </body>
 </html>
