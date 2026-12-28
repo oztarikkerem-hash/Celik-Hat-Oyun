@@ -34,3 +34,5 @@ Aşağıdakilerin hepsi Sketchfab'den, **CC BY 4.0** (creativecommons.org/licens
 - Türkçe replikler: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) ile üretildi.
 - Yazı tipleri: Saira Condensed, Share Tech Mono, Courier Prime, Old Standard TT, Rye
   (Google Fonts, SIL OFL 1.1). Kütüphaneler: three.js (MIT), Rapier (Apache-2.0), PeerJS (MIT).
+- Kerkenez 7.62, Tuğrul .338 ve muharebe bıçağı: özgün, Çelik Hat için kodla
+  üretildi (`tools/ozgun_silahlar.py`; dış model, doku ya da fotoğraf yok).
