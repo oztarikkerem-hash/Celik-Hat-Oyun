@@ -31,7 +31,6 @@ Aşağıdakilerin hepsi Sketchfab'den, **CC BY 4.0** (creativecommons.org/licens
   (sketchfab.com/3d-models/m2-browning-machine-gun-70a737b00d7643978a1884fa026e56c4).
   Dokular küçültüldü, üçgen sayısı yarıya indirildi.
 - Atış sesleri: The Free Firearm Sound Library (CC0).
-- Türkçe replikler: Piper, Fahrettin ve Fettah sesleri (rhasspy/piper-voices, MIT;
-  eğitim verisi NabuCasa voice-datasets, CC0).
+- Türkçe replikler: VoxCPM2 (openbmb/VoxCPM2, Apache-2.0) ile üretildi.
 - Yazı tipleri: Saira Condensed, Share Tech Mono, Courier Prime, Old Standard TT, Rye
   (Google Fonts, SIL OFL 1.1). Kütüphaneler: three.js (MIT), Rapier (Apache-2.0), PeerJS (MIT).
