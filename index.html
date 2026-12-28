@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Rye&family=Saira+Condensed:wght@400;600;700&family=Share+Tech+Mono&display=swap">
 <style>@font-face{font-family:"Celik Poster";src:url("assets/fonts/celik-poster.woff2") format("woff2");font-display:swap}</style>
-<link rel="stylesheet" href="oyun.css?v=eee94cd2f1">
+<link rel="stylesheet" href="oyun.css?v=7fb2ab6658">
 <script type="importmap">{"imports": {"three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/", "rapier": "./vendor/rapier3d-compat.js"}}</script>
 <link rel="modulepreload" href="./vendor/rapier3d-compat.js">
 </head>
@@ -370,6 +370,7 @@
     </div>
   </div>
   <button id="home-licenses-btn" class="home-licenses-link" type="button">Lisanslar</button>
+  <nav class="home-belge" aria-label="Belgeler"><a href="gizlilik.html" target="_blank" rel="noopener">Gizlilik politikası</a><a href="kosullar.html" target="_blank" rel="noopener">Kullanım koşulları</a></nav>
 </div>
 <div id="licensesScreen" class="overlay missions-screen licenses-screen" hidden>
   <div class="home-wrap">
@@ -412,6 +413,7 @@
       CC BY 4.0: <span class="mono">creativecommons.org/licenses/by/4.0</span></p>
     <div class="btn-row">
       <button id="licenses-back-btn" class="ghost-btn" type="button">Ana menüye dön</button>
+      <a class="ghost-btn" href="gizlilik.html" target="_blank" rel="noopener">Gizlilik politikası</a>
     </div>
   </div>
 </div>
@@ -569,6 +571,6 @@
     </div>
   </div>
 </div>
-<script>(function(){var n="eee94cd2f1";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
+<script>(function(){var n="7fb2ab6658";function o(){var e=document.createElement("script");e.type="module",e.src="oyun.js?v="+n,document.body.appendChild(e)}fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(e){return e.ok?e.json():null}).then(function(e){if(e&&e.build&&e.build!==n){var t=new URL(location.href);if(t.searchParams.get("v")!==e.build){t.searchParams.set("v",e.build),location.replace(t.href);return}}o()}).catch(o),"serviceWorker"in navigator&&!/^(localhost|127\.|\[::1\])/.test(location.hostname)&&navigator.serviceWorker.register("sw.js").catch(function(){})})();</script>
 </body>
 </html>

@@ -21,80 +21,134 @@
   p, li { margin: 0 0 10px; }
   ul { padding-left: 20px; }
   a { color: inherit; }
-  .en { margin-top: 48px; color: var(--soluk); font-size: 15px; }
-  .en h2 { color: var(--murekkep); }
+  .diller { font-size: 15px; margin: 0 0 20px; }
+  .en { margin-top: 64px; }
+  .en h1 { padding-top: 28px; border-top: 3px double var(--cizgi); }
 </style>
 </head>
 <body>
+<main>
+<p class="diller"><a href="#en" lang="en">English</a></p>
 <h1>Gizlilik Politikası</h1>
-<p class="tarih">Çelik Hat · Son güncelleme: 8 Aralık 2026</p>
+<p class="tarih">Çelik Hat · Son güncelleme: 28 Aralık 2026</p>
 
 <p>Çelik Hat, tarayıcıda ve Android uygulaması olarak çalışan bir oyundur.
 Hesap açtırmaz, reklam göstermez, uygulama içi satın alma yoktur ve
 kullanıcıyı izleyen bir analiz aracı kullanmaz.</p>
 
 <h2>Cihazında saklananlar</h2>
-<p>İlerlemen (bitirilen görevler, kontrol noktaları), oyun içi kredin,
-ayarların ve çok oyunculu oyunda seçtiğin takma ad yalnızca cihazındaki
-tarayıcı depolamasında (localStorage) tutulur. Bu bilgiler bize ya da
-başka birine gönderilmez. Uygulamanın verilerini silmek ya da uygulamayı
-kaldırmak hepsini siler.</p>
+<p>İlerlemen, oyun içi kredin, ayarların, çok oyunculuda seçtiğin takma ad,
+arkadaş kodun ve listen, son yazışmaların ve engellediğin oyuncular yalnızca
+cihazındaki tarayıcı depolamasında tutulur; bize gönderilmez. Silmek için
+Chrome'da Ayarlar › Site ayarları bölümünden
+<em>oztarikkerem-hash.github.io</em> verilerini temizle. Android uygulaması da
+bu depolamayı kullanır: uygulamayı kaldırmak tek başına bu verileri silmeyebilir.</p>
 
 <h2>Oyunun indirilmesi</h2>
-<p>Oyunun dosyaları GitHub Pages'ten (GitHub, Inc.) iner; yazı tipleri
-Google Fonts'tan (Google LLC) gelir. Her web sitesinde olduğu gibi bu
-sunucular isteği yanıtlayabilmek için IP adresini ve tarayıcı bilgisini
-görür; bunlar ilgili şirketin kendi gizlilik politikasına tabidir.
-Biz bu kayıtlara erişmeyiz.</p>
+<p>Oyunun dosyaları GitHub Pages'ten (GitHub, Inc.), yazı tipleri Google
+Fonts'tan (Google LLC) iner. Her web sitesinde olduğu gibi bu sunucular
+isteği yanıtlayabilmek için IP adresini ve tarayıcı bilgisini görür; bunlar
+ilgili şirketin gizlilik politikasına tabidir. Biz bu kayıtlara erişmeyiz.</p>
 
-<h2>Çok oyunculu oyun</h2>
-<p>Çok oyunculu oyun, oyuncuları birbirine doğrudan (WebRTC ile) bağlar.
-İlk eşleşme için PeerJS'in ücretsiz sinyal sunucusu (0.peerjs.com)
-kullanılır; bu sunucu ve aynı odadaki oyuncular bağlantı kurulabilmesi
-için IP adresini görür. Oyun sırasında oyun durumu (konum, atışlar,
-skor), seçtiğin takma ad ve lobideki yazılı sohbet mesajları yalnızca
-aynı odadaki oyunculara gider; hiçbir sunucuda saklanmaz, oda kapanınca
-kaybolur. Sohbette istemediğin bir oyuncuyu adının yanındaki düğmeyle
-susturabilirsin; mesajlar kaba sözlere karşı süzülür. Ses ya da görüntü
-aktarımı yoktur. Çok oyunculu oyuna girmezsen bu bağlantıların hiçbiri
-kurulmaz.</p>
-<p>Arkadaş listendeki biriyle yazışırsan mesajlar ikinizin cihazı arasında
-doğrudan gider; bizim ya da başkasının sunucusunda saklanmaz. Son mesajlar
-yalnızca ikinizin cihazında durur, arkadaşı listenden silince seninkiler de
-silinir. Mesajlar kaba sözlere karşı süzülür. Arkadaşın varsa oyun, çevrimiçi
-göründüğünü bildirebilmek için bu bağlantıyı ana menüde de kurar.</p>
+<h2>Çok oyunculu oyun ve yazışma</h2>
+<ul>
+<li><strong>Bağlantı:</strong> Oyuncular birbirine şifreli olarak (WebRTC) bağlanır.
+Bağlantıyı kurmak için PeerJS'in sinyal sunucusu, Google ve Cloudflare'in
+STUN sunucuları kullanılır; doğrudan bağlantı kurulamazsa şifreli veri
+PeerJS'in aktarma (TURN) sunucusundan geçer. Bu sunucular ve bağlandığın
+oyuncular IP adresini görür.</li>
+<li><strong>Odadakilere gidenler:</strong> Takma adın, seviyen, oyun durumun
+(konum, atış, skor), yazdığın mesajlar ve arkadaş kodundan üretilen oyuncu
+kimliğin. Hiçbiri bizim bir sunucumuzda saklanmaz.</li>
+<li><strong>Arkadaşlar:</strong> Yazıştığınız mesajlar yalnızca ikinizin cihazında
+durur. Arkadaşı listenden silince sendeki yazışma da silinir. Arkadaşın varsa
+oyun, çevrimiçi göründüğünü bildirmek için bu bağlantıyı ana menüde de kurar.</li>
+<li><strong>Yok:</strong> Ses ve görüntü aktarımı yoktur. Çok oyunculu bölüme hiç
+girmezsen ve arkadaşın yoksa bu bağlantılar kurulmaz.</li>
+</ul>
+
+<h2>Bildirme ve engelleme</h2>
+<p>Bir oyuncuyu “Bildir / Engelle” ile bildirdiğinde bildirim senin e-posta
+uygulamandan bize gelir. İçinde o oyuncunun adı, oyuncu kimliği ve son
+mesajları, senin takma adın ve oyuncu kimliğin, seçtiğin neden ve açıklaman
+bulunur; e-posta adresini de görürüz. Bunları yalnızca bildirimi incelemek
+için kullanır, en geç 12 ay içinde sileriz. Daha erken silinmesini
+aşağıdaki adresten isteyebilirsin.</p>
 
 <h2>İzinler</h2>
 <p>Android uygulaması yalnızca internet erişimi ister. Kamera, mikrofon,
-konum, rehber ya da dosya izni istemez. Telefonda isteğe bağlı jiroskopla
-nişan, ayarlardan açılırsa cihazın hareket algılayıcısını oyun içinde
-kullanır; bu veri cihazdan çıkmaz.</p>
+konum, rehber ya da dosya izni istemez. İsteğe bağlı jiroskopla nişan,
+ayarlardan açılırsa cihazın hareket algılayıcısını oyun içinde kullanır; bu
+veri cihazdan çıkmaz.</p>
 
 <h2>Çocuklar</h2>
 <p>Oyun savaş temalıdır ve 13 yaş altı çocuklara yönelik değildir.
-Çocuklardan bilerek kişisel veri toplamayız; zaten hiç kişisel veri
-toplamıyoruz.</p>
+Çocuklardan bilerek kişisel veri toplamayız.</p>
 
 <h2>Değişiklikler ve iletişim</h2>
 <p>Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir.
-Soruların için:
-<a href="https://github.com/oztarikkerem-hash/Celik-Hat-Oyun/issues">github.com/oztarikkerem-hash/Celik-Hat-Oyun/issues</a>.</p>
+Soruların ve silme isteklerin için:
+<a href="mailto:tarikozkerem38@gmail.com">tarikozkerem38@gmail.com</a>.</p>
 
-<div class="en">
-<h2>Privacy Policy (English summary)</h2>
-<p>Çelik Hat has no accounts, no ads, no in-app purchases and no analytics.
-Progress, settings and your multiplayer nickname are stored only in your
-device's browser storage and are never sent to us. Game files are served by
-GitHub Pages and fonts by Google Fonts, which see your IP address as any web
-server does. Multiplayer connects players directly over WebRTC, using the
-free PeerJS signaling server (0.peerjs.com) to set up the connection; that
-server and the other players in your room can see your IP address. Game
-state, your nickname and lobby text chat go only to players in the same room;
-nothing is stored on a server. You can mute any player in chat, and messages
-are filtered for profanity. There is no voice or video. The
-Android app requests only internet access. The game is not directed at
-children under 13. Questions:
-<a href="https://github.com/oztarikkerem-hash/Celik-Hat-Oyun/issues">GitHub issues</a>.</p>
-</div>
+<section class="en" id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="tarih">Çelik Hat · Last updated: 28 December 2026</p>
+<p>Çelik Hat is a game that runs in the browser and as an Android app. It has
+no accounts, no ads, no in-app purchases and no analytics.</p>
+
+<h2>Stored on your device</h2>
+<p>Your progress, in-game credits, settings, multiplayer nickname, friend code
+and list, recent messages and blocked players are kept only in your device's
+browser storage and are not sent to us. To delete them, clear the data of
+<em>oztarikkerem-hash.github.io</em> in Chrome under Settings › Site settings.
+The Android app uses the same storage, so uninstalling the app alone may not
+remove this data.</p>
+
+<h2>Downloading the game</h2>
+<p>Game files are served by GitHub Pages (GitHub, Inc.) and fonts by Google
+Fonts (Google LLC). Like any web server, they see your IP address and browser
+details; this is covered by their own privacy policies. We have no access to
+those logs.</p>
+
+<h2>Multiplayer and messaging</h2>
+<ul>
+<li><strong>Connection:</strong> Players connect to each other with encryption
+(WebRTC). The PeerJS signalling server and the STUN servers of Google and
+Cloudflare are used to set this up. If a direct connection is not possible,
+the encrypted data passes through a PeerJS relay (TURN) server. These servers
+and the players you connect to can see your IP address.</li>
+<li><strong>What others in the room receive:</strong> your nickname, level, game
+state (position, shots, score), the messages you write, and a player ID
+derived from your friend code. None of it is stored on a server of ours.</li>
+<li><strong>Friends:</strong> messages stay only on your two devices. Removing a
+friend also deletes the conversation on your side. If you have friends, the
+game also opens this connection in the main menu to show you as online.</li>
+<li><strong>Not used:</strong> there is no voice or video. If you never open
+multiplayer and have no friends added, these connections are not made.</li>
+</ul>
+
+<h2>Reporting and blocking</h2>
+<p>When you report a player with “Report / Block”, the report is sent to us from
+your own email app. It contains that player's name, player ID and recent
+messages, your nickname and player ID, the reason you chose and your note; we
+also see your email address. We use this only to review the report and delete it
+within 12 months at the latest. You can ask for earlier deletion at the address
+below.</p>
+
+<h2>Permissions</h2>
+<p>The Android app asks only for internet access. It does not ask for camera,
+microphone, location, contacts or files. Optional gyroscope aiming, if you turn
+it on in settings, uses the motion sensor inside the game; that data does not
+leave your device.</p>
+
+<h2>Children</h2>
+<p>The game has a war theme and is not directed at children under 13. We do not
+knowingly collect personal data from children.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, this page and the date above are updated. For
+questions and deletion requests: <a href="mailto:tarikozkerem38@gmail.com">tarikozkerem38@gmail.com</a>.</p>
+</section>
+</main>
 </body>
 </html>
